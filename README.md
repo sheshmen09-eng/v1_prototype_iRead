@@ -3,4 +3,4 @@ members: Tuazon, Chelsy Mei(programmer) & Refuerzo, Jhenelle Fern
 from: BSCS 3A
 
 
-pygame and its is used to design the system and is required to run the game.
+pygame is used to design the system and is required to run the game.
