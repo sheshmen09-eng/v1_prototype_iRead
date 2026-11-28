@@ -1,0 +1,146 @@
+============================================================
+iREAD LOCAL PROGRESS DATABASE (NOTEPAD FORMAT)
+============================================================
+Created On        : 2026-11-28 13:17:30
+First Run         : YES (No prior log files detected)
+Default Character : Girl
+Player Name       : JHENELLE
+Current Stage     : READY_FOR_MAIN_APP
+Completed Story   : None
+Last Checkpoint   : Initialization Complete
+Notes             : Expandable fields for future progress updates.
+------------------------------------------------------------
+Setting Music : 41
+------------------------------------------------------------
+Setting Voice : 66
+------------------------------------------------------------
+Setting Effects : 35
+------------------------------------------------------------
+Setting Reading Language : English
+------------------------------------------------------------
+Setting Quiz Language : English
+------------------------------------------------------------
+Setting Guidance Mode : on
+------------------------------------------------------------
+Setting App Lock : on
+------------------------------------------------------------
+Setting Limit Screen Time : on
+------------------------------------------------------------
+Setting Screen Time Report : on
+------------------------------------------------------------
+ACTIVITY LOG
+------------------------------------------------------------
+[2026-11-28 13:17:30] First launch detected. Created progress_db.txt.
+[2026-11-28 13:17:35] User tapped to start. Launching opening.py (is_first_run=True).
+[2026-11-28 13:17:43] Completed prologue book pages.
+[2026-11-28 13:17:44] Default character selected: Girl.
+[2026-11-28 13:17:46] Default character selected: Boy.
+[2026-11-28 13:17:46] Default character selected: Girl.
+[2026-11-28 13:17:47] Proceeded to name entry.
+[2026-11-28 13:18:03] Player name saved: JHENELLE.
+[2026-11-28 13:18:05] Opening finished for 'JHENELLE' (Girl).
+[2026-11-28 13:18:07] Selected SETTINGS on home.py -> opening settings.py.
+[2026-11-28 13:18:08] Switched Settings tab to Language.
+[2026-11-28 13:18:08] Switched Settings tab to Guidance Mode.
+[2026-11-28 13:18:09] Switched Settings tab to General.
+[2026-11-28 13:18:10] Updated Music placeholder volume to 48%.
+[2026-11-28 13:18:11] Updated Voice placeholder volume to 61%.
+[2026-11-28 13:18:12] Switched Settings tab to Guidance Mode.
+[2026-11-28 13:18:13] Toggled Guidance Mode on.
+[2026-11-28 13:18:21] Toggled app_lock placeholder to on.
+[2026-11-28 13:18:22] Toggled app_lock placeholder to off.
+[2026-11-28 13:18:22] Toggled app_lock placeholder to on.
+[2026-11-28 13:18:22] Toggled app_lock placeholder to off.
+[2026-11-28 13:18:23] Toggled limit_screen_time placeholder to on.
+[2026-11-28 13:18:24] Toggled limit_screen_time placeholder to off.
+[2026-11-28 13:18:25] Toggled screen_time_report placeholder to on.
+[2026-11-28 13:18:25] Toggled screen_time_report placeholder to off.
+[2026-11-28 13:18:27] Exited settings back to home.py.
+[2026-11-28 13:28:28] Exited avatar.py -> returning to home.py.
+[2026-11-28 13:28:30] Clicked X on home.py -> returning to loading_screen.py.
+[2026-11-28 13:28:30] System launched. Existing log files found: .DS_Store, progress_db.txt
+[2026-11-28 13:39:43] Opened Change Gender page from avatar.py.
+[2026-11-28 13:39:45] Updated Default Character in avatar.py to Boy.
+[2026-11-28 13:39:46] Updated Default Character in avatar.py to Girl.
+[2026-11-28 13:39:48] Confirmed character 'Girl' and returned to Avatar Customization.
+[2026-11-28 13:39:49] Clicked Shop in avatar.py -> opening buy.py.
+[2026-11-28 13:39:52] Exited buy.py -> returning to avatar.py.
+[2026-11-28 13:39:55] Clicked Shop in avatar.py -> opening buy.py.
+[2026-11-28 13:40:01] Exited buy.py -> returning to avatar.py.
+[2026-11-28 13:40:07] Opened Change Gender page from avatar.py.
+[2026-11-28 13:40:10] Confirmed character 'Girl' and returned to Avatar Customization.
+[2026-11-28 13:40:18] Exited avatar.py -> returning to home.py.
+[2026-11-28 13:40:21] Clicked X on home.py -> returning to loading_screen.py.
+[2026-11-28 13:40:21] System launched. Existing log files found: .DS_Store, progress_db.txt
+[2026-11-28 13:43:46] Opened Change Gender page from avatar.py.
+[2026-11-28 13:43:48] Confirmed character 'Girl' and returned to Avatar Customization.
+[2026-11-28 13:45:48] Clicked Shop in avatar.py -> opening buy.py.
+[2026-11-28 13:45:51] Exited buy.py -> returning to avatar.py.
+[2026-11-28 13:45:52] Opened Change Gender page from avatar.py.
+[2026-11-28 13:45:54] Confirmed character 'Girl' and returned to Avatar Customization.
+[2026-11-28 13:45:56] Clicked Shop in avatar.py -> opening buy.py.
+[2026-11-28 13:45:57] Exited buy.py -> returning to avatar.py.
+[2026-11-28 13:46:03] Exited avatar.py -> returning to home.py.
+[2026-11-28 13:46:06] Selected SETTINGS on home.py -> opening settings.py.
+[2026-11-28 13:46:07] Exited settings back to home.py.
+[2026-11-28 13:46:08] Selected AVATAR on home.py -> opening avatar.py.
+[2026-11-28 13:48:15] Clicked Shop in avatar.py -> opening buy.py.
+[2026-11-28 13:48:17] Exited buy.py -> returning to avatar.py.
+[2026-11-28 13:48:18] Opened Change Gender page from avatar.py.
+[2026-11-28 13:48:21] Updated Default Character in avatar.py to Boy.
+[2026-11-28 13:48:23] Updated Default Character in avatar.py to Girl.
+[2026-11-28 13:48:24] Confirmed character 'Girl' and returned to Avatar Customization.
+[2026-11-28 13:48:25] Exited avatar.py -> returning to home.py.
+[2026-11-28 13:48:28] Selected SETTINGS on home.py -> opening settings.py.
+[2026-11-28 13:48:30] Switched Settings tab to Language.
+[2026-11-28 13:48:31] Exited settings back to home.py.
+[2026-11-28 13:48:32] Selected SETTINGS on home.py -> opening settings.py.
+[2026-11-28 13:48:34] Updated Effects placeholder volume to 63%.
+[2026-11-28 13:48:36] Exited settings back to home.py.
+[2026-11-28 14:01:29] Selected SETTINGS on home.py -> opening settings.py.
+[2026-11-28 14:01:30] Switched Settings tab to Language.
+[2026-11-28 14:01:31] Switched Settings tab to Guidance Mode.
+[2026-11-28 14:01:33] Toggled Guidance Mode off.
+[2026-11-28 14:01:34] Toggled Guidance Mode on.
+[2026-11-28 14:01:34] Toggled app_lock placeholder to on.
+[2026-11-28 14:01:35] Toggled limit_screen_time placeholder to on.
+[2026-11-28 14:01:35] Toggled screen_time_report placeholder to on.
+[2026-11-28 14:01:37] Exited settings back to home.py.
+[2026-11-28 14:01:39] Selected AVATAR on home.py -> opening avatar.py.
+[2026-11-28 14:01:41] Opened Change Gender page from avatar.py.
+[2026-11-28 14:01:43] Updated Default Character in avatar.py to Boy.
+[2026-11-28 14:01:44] Updated Default Character in avatar.py to Girl.
+[2026-11-28 14:01:44] Updated Default Character in avatar.py to Boy.
+[2026-11-28 14:01:45] Confirmed character 'Boy' and returned to Avatar Customization.
+[2026-11-28 14:01:47] Opened Change Gender page from avatar.py.
+[2026-11-28 14:01:48] Updated Default Character in avatar.py to Girl.
+[2026-11-28 14:01:49] Confirmed character 'Girl' and returned to Avatar Customization.
+[2026-11-28 14:01:50] Clicked Shop in avatar.py -> opening buy.py.
+[2026-11-28 14:01:52] Exited buy.py -> returning to avatar.py.
+[2026-11-28 14:01:52] Exited avatar.py -> returning to home.py.
+[2026-11-28 14:01:54] Selected ADVENTURE on home.py -> opening adventure.py.
+[2026-11-28 14:02:00] Selected English in adventure.py -> opened story selection.
+[2026-11-28 14:02:08] Clicked Story 1 placeholder (English) -> story coming soon…
+[2026-11-28 14:02:09] Clicked Story 2 placeholder (English) -> story coming soon…
+[2026-11-28 14:02:10] Clicked Story 3 placeholder (English) -> story coming soon…
+[2026-11-28 14:02:11] Returned from Adventure story selection to language selection.
+[2026-11-28 14:02:12] Selected Tagalog in adventure.py -> opened story selection.
+[2026-11-28 14:02:13] Clicked Story 1 placeholder (Tagalog) -> story coming soon…
+[2026-11-28 14:02:14] Clicked Story 2 placeholder (Tagalog) -> story coming soon…
+[2026-11-28 14:02:15] Clicked Story 3 placeholder (Tagalog) -> story coming soon…
+[2026-11-28 14:02:16] Returned from Adventure story selection to language selection.
+[2026-11-28 14:02:17] Exited adventure.py -> returning to home.py.
+[2026-11-28 14:02:18] Selected QUIZ MODE on home.py -> opening quiz.py.
+[2026-11-28 14:02:19] Clicked Quiz 1 placeholder -> story coming soon…
+[2026-11-28 14:02:21] Clicked Quiz 2 placeholder -> story coming soon…
+[2026-11-28 14:02:22] Clicked Quiz 3 placeholder -> story coming soon…
+[2026-11-28 14:02:24] Exited quiz.py -> returning to home.py.
+[2026-11-28 14:02:54] Clicked Quiz 1 placeholder -> quiz coming soon…
+[2026-11-28 14:02:55] Clicked Quiz 2 placeholder -> quiz coming soon…
+[2026-11-28 14:02:57] Exited quiz.py -> returning to home.py.
+[2026-11-28 14:10:15] Exited reward.py -> returning to home.py.
+[2026-11-28 14:10:17] Selected QUIZ MODE on home.py -> opening quiz.py.
+[2026-11-28 14:10:18] Clicked Quiz 2 placeholder -> quiz coming soon…
+[2026-11-28 14:10:21] Exited quiz.py -> returning to home.py.
+[2026-11-28 14:10:22] Selected SETTINGS on home.py -> opening settings.py.
+[2026-11-28 14:10:24] Exited settings back to home.py.
